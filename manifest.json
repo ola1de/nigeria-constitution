@@ -1,0 +1,57 @@
+{
+  "title": "Constitution of the Federal Republic of Nigeria (1999)",
+  "shortTitle": "Nigerian Constitution (1999)",
+  "source": "Federal Republic of Nigeria — 1999 Constitution (as amended)",
+  "chapters": [
+    {
+      "id": "preamble",
+      "title": "Preamble",
+      "file": "preamble.json"
+    },
+    {
+      "id": "chapter-1",
+      "title": "Chapter I — General Provisions",
+      "file": "chapter-1.json"
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter II — Fundamental Objectives and Directive Principles of State Policy",
+      "file": "chapter-2.json"
+    },
+    {
+      "id": "chapter-3",
+      "title": "Chapter III — Citizenship",
+      "file": "chapter-3.json"
+    },
+    {
+      "id": "chapter-4",
+      "title": "Chapter IV — Fundamental Rights",
+      "file": "chapter-4.json"
+    },
+    {
+      "id": "chapter-5",
+      "title": "Chapter V — The Legislature",
+      "file": "chapter-5.json"
+    },
+    {
+      "id": "chapter-6",
+      "title": "Chapter VI — The Executive",
+      "file": "chapter-6.json"
+    },
+    {
+      "id": "chapter-7",
+      "title": "Chapter VII — The Judicature",
+      "file": "chapter-7.json"
+    },
+    {
+      "id": "chapter-8",
+      "title": "Chapter VIII — Federal Capital Territory, Abuja and General Supplementary Provisions",
+      "file": "chapter-8.json"
+    },
+    {
+      "id": "schedules",
+      "title": "Schedules",
+      "file": "schedules.json"
+    }
+  ]
+}
